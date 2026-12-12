@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+<title id="title">Chasing Salt riparian fieldwork illustration</title>
+<desc id="desc">A wooded stream corridor with a field researcher collecting a sample beside the stream.</desc>
+<defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#dce5d6"/><stop offset="1" stop-color="#aebfa7"/></linearGradient>
+  <linearGradient id="water" x2="0" y2="1"><stop stop-color="#8eaa9f"/><stop offset="1" stop-color="#385a51"/></linearGradient>
+</defs>
+<rect width="1200" height="700" fill="url(#sky)"/>
+<path d="M0 270 Q180 110 380 250 Q560 120 760 255 Q980 90 1200 235 L1200 480 L0 480Z" fill="#7f967a" opacity=".62"/>
+<path d="M0 330 Q170 170 350 320 Q520 175 710 315 Q920 155 1200 310 L1200 520 L0 520Z" fill="#49674f"/>
+<g fill="#294333">
+ <path d="M55 420V130h18v290z M-20 220Q65 45 145 220Q80 310-20 220Z"/>
+ <path d="M210 440V85h22v355z M145 190Q220 0 295 190Q220 285 145 190Z"/>
+ <path d="M920 450V70h24v380z M840 185Q930 -5 1020 185Q930 290 840 185Z"/>
+ <path d="M1080 430V125h20v305z M1010 230Q1090 55 1170 230Q1090 315 1010 230Z"/>
+</g>
+<path d="M0 470 Q180 415 360 460 Q560 520 760 460 Q980 405 1200 470 L1200 700 L0 700Z" fill="#59634a"/>
+<path d="M0 520 Q200 470 390 530 Q570 585 755 520 Q930 455 1200 515 L1200 700 L0 700Z" fill="url(#water)"/>
+<path d="M0 555 Q210 515 390 563 T770 555 T1200 555" fill="none" stroke="#d2ded0" stroke-width="8" opacity=".6"/>
+<path d="M0 620 Q220 575 405 620 T810 610 T1200 605" fill="none" stroke="#b6c9bb" stroke-width="5" opacity=".55"/>
+<g transform="translate(770 330)">
+ <path d="M70 110 Q94 130 115 178 L80 194 Q54 150 42 137Z" fill="#b7c59b"/>
+ <path d="M40 130 Q18 160 -6 205 L22 218 Q55 181 76 158Z" fill="#26372e"/>
+ <circle cx="45" cy="75" r="25" fill="#bf9476"/>
+ <path d="M20 73 Q26 37 66 49 Q83 61 69 82 Q44 67 20 73Z" fill="#26372e"/>
+ <path d="M29 103 Q60 95 83 126 L106 178 L43 191 L16 137Z" fill="#52694e"/>
+ <path d="M75 124 Q112 135 135 174 L123 185 Q96 167 71 155Z" fill="#bf9476"/>
+ <path d="M123 181 L146 202" stroke="#bf9476" stroke-width="12" stroke-linecap="round"/>
+ <path d="M140 201 L157 212" stroke="#dce5d6" stroke-width="18" stroke-linecap="round"/>
+ <path d="M15 185 L-3 233 M62 187 L78 236" stroke="#26372e" stroke-width="17" stroke-linecap="round"/>
+ <path d="M-3 233 L-29 239 M78 236 L100 246" stroke="#1d2c25" stroke-width="16" stroke-linecap="round"/>
+</g>
+<g stroke="#d7dfca" stroke-width="5" fill="none"><path d="M695 555v-44m0 18h30m-30 0h-30"/><path d="M910 575v-45m0 20h28"/></g>
+<rect x="42" y="40" width="380" height="112" rx="3" fill="#18271f" opacity=".88"/>
+<text x="72" y="88" fill="#b8c99f" font-family="monospace" font-size="20" letter-spacing="4">RIPARIAN FIELD NOTES</text>
+<text x="72" y="126" fill="#f2f0e8" font-family="Georgia,serif" font-size="34">Chasing Salt</text>
+</svg>
