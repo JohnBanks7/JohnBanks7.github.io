@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Johnathan Banks — geospatial analysis, environmental research, cartography, and ecological fieldwork.">
+  <meta name="theme-color" content="#18221d">
+  <title>Johnathan Banks — Geospatial & Environmental Research</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <header class="site-header">
+    <a class="wordmark" href="#home" aria-label="Johnathan Banks home">JB<span>.</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="#work">Selected work</a>
+      <a href="#applications">Web applications</a>
+      <a href="#fieldwork">Fieldwork</a>
+      <a href="#about">About</a>
+      <a class="nav-contact" href="#contact">Contact ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> GEOSPATIAL ANALYSIS · ENVIRONMENTAL RESEARCH</p>
+        <h1>Mapping the<br><em>living world.</em></h1>
+        <p class="hero-lede">I'm Johnathan Banks — a geospatial analyst and environmental researcher working at the intersection of spatial data, remote sensing, ecology, and field science.</p>
+        <div class="hero-actions">
+          <a class="button button-light" href="#work">Explore my work <span>↓</span></a>
+          <a class="text-link" href="#contact">Contact me ↗</a>
+        </div>
+        <div class="hero-meta">
+          <span>HARRISONBURG, VIRGINIA</span><span>AVAILABLE FOR GIS & ENVIRONMENTAL OPPORTUNITIES</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image"></div>
+        <div class="hero-image-caption"><span>01 / FIELD NOTES</span><span>Arctic tundra · Alaska</span></div>
+        <div class="hero-stamp">GIS<br>×<br>ECOLOGY</div>
+      </div>
+    </section>
+
+    <section class="intro-strip">
+      <p>Spatial thinking for environmental questions — from satellite-scale change to measurements made in the field.</p>
+      <div class="intro-tags"><span>REMOTE SENSING</span><span>CARTOGRAPHY</span><span>FIELD ECOLOGY</span></div>
+    </section>
+
+    <section class="section work-section" id="work">
+      <div class="section-heading">
+        <div><p class="eyebrow">01 — SELECTED WORK</p><h2>Projects & <em>research.</em></h2></div>
+        <p class="section-note">A selection of mapping, spatial analysis, and ecological research projects. Select a project to view the work at full size.</p>
+      </div>
+
+      <div class="project-grid revised-project-grid">
+        <article class="project-card project-feature">
+          <button class="image-button" data-image="assets/arctic-poster.jpg" data-title="Circumpolar Arctic Vegetation and Summer Temperature, 2001–2025">
+            <img src="assets/arctic-poster.jpg" alt="Research poster mapping circumpolar Arctic vegetation greenness, summer temperature, and elevation">
+            <span class="view-label">VIEW PROJECT ↗</span>
+          </button>
+          <div class="project-info"><div><p class="eyebrow">REMOTE SENSING · CLIMATE</p><h3>Circumpolar Arctic Change</h3></div><span class="project-year">2001—2025</span></div>
+          <p class="project-desc">Circumpolar analysis of vegetation greenness and summer temperature using MODIS NDVI, ERA5-Land, and elevation data. The project combines satellite time series, raster analysis, and cartographic synthesis.</p>
+          <p class="small-note">R · Google Earth Engine · ArcGIS Pro · Remote sensing</p>
+        </article>
+
+        <article class="project-card">
+          <button class="image-button" data-image="assets/smith-creek-retrospective-poster.jpg" data-title="A 20-Year Retrospective Analysis on Stream Restoration: A Case Study of Smith Creek">
+            <img src="assets/smith-creek-retrospective-poster.jpg" alt="Research poster on a 20-year retrospective analysis of stream restoration at Smith Creek, co-authored by Olivia Long and John Banks">
+            <span class="view-label">VIEW POSTER ↗</span>
+          </button>
+          <div class="project-info"><div><p class="eyebrow">COLLABORATIVE RESEARCH · STREAM ECOLOGY</p><h3>20-Year Smith Creek Restoration Study</h3></div></div>
+          <p class="project-desc">Co-authored with Olivia Long, advised by Dr. Christine May. This retrospective study compares aquatic community structure and water-quality conditions over time following restoration in Smith Creek, Virginia. My contribution covered approximately half of the project work.</p>
+          <p class="small-note">Fish assemblage, water temperature, nutrients, restoration history, and ecological interpretation. The supplied poster identifies macroinvertebrate processing as ongoing.</p>
+          <a class="inline-download" href="assets/Smith-Creek-Retrospective-Research-Poster.pptx" download>Download original PowerPoint poster ↗</a>
+        </article>
+
+        <article class="project-card">
+          <button class="image-button" data-image="assets/brook-trout-poster.jpg" data-title="Brook Trout Thermal Habitat and Riparian Restoration">
+            <img src="assets/brook-trout-poster.jpg" alt="Brook trout research poster about stream temperature and riparian restoration">
+            <span class="view-label">VIEW PROJECT ↗</span>
+          </button>
+          <div class="project-info"><div><p class="eyebrow">ECOLOGICAL DATA ANALYSIS</p><h3>Brook Trout Thermal Habitat</h3></div></div>
+          <p class="project-desc">Smith Creek research examining stream temperature, riparian restoration, and thermal habitat for brook trout. Combines continuous temperature monitoring, historical comparisons, and spatial analysis.</p>
+          <div class="metric-row"><span><b>4</b> monitoring sites</span><span><b>21°C</b> thermal reference threshold</span></div>
+          <p class="small-note">ArcGIS · R · Python · Stream-temperature monitoring</p>
+        </article>
+
+        <article class="project-card">
+          <button class="image-button" data-image="assets/andes-amazon-headwaters-map.jpg" data-title="The Andes: Headwaters of the Amazon">
+            <img src="assets/andes-amazon-headwaters-map.jpg" alt="Cartographic map of the Andes and Amazon river basin">
+            <span class="view-label">VIEW MAP ↗</span>
+          </button>
+          <div class="project-info"><div><p class="eyebrow">CARTOGRAPHY · HYDROLOGY</p><h3>The Andes: Headwaters of the Amazon</h3></div></div>
+          <p class="project-desc">Regional cartographic narrative of the Andes and Amazon headwaters, showing topography, river networks, and the relationship between mountain landscapes and the Amazon Basin.</p>
+        </article>
+
+        <article class="project-card">
+          <button class="image-button" data-image="assets/pacific-northwest-map.jpg" data-title="The American Pacific Northwest">
+            <img src="assets/pacific-northwest-map.jpg" alt="Regional map of Washington, Oregon, and Idaho titled The American Pacific Northwest">
+            <span class="view-label">VIEW MAP ↗</span>
+          </button>
+          <div class="project-info"><div><p class="eyebrow">REGIONAL CARTOGRAPHY</p><h3>The American Pacific Northwest</h3></div></div>
+          <p class="project-desc">Regional reference map of Washington, Oregon, and Idaho, combining terrain, state boundaries, major highways, water bodies, and cities symbolized by population.</p>
+          <p class="small-note">Cartographer: Johnathan Banks · Data sources listed on the map: USGS and U.S. Census Bureau.</p>
+        </article>
+
+        <article class="project-card">
+          <button class="image-button" data-image="assets/california-precipitation-wildfire-map.jpg" data-title="California Precipitation and Wildfires">
+            <img src="assets/california-precipitation-wildfire-map.jpg" alt="California map comparing precipitation patterns and wildfire locations">
+            <span class="view-label">VIEW MAP ↗</span>
+          </button>
+          <div class="project-info"><div><p class="eyebrow">CARTOGRAPHY · CLIMATE</p><h3>Precipitation Change and California Wildfires</h3></div></div>
+          <p class="project-desc">Map examining how changes in average precipitation between the 1990s and 2010s relate spatially to wildfire locations across California.</p>
+          <p class="small-note">Cartographic project by Johnathan Banks, Thomas McNeal, and Lydia Ritchey.</p>
+        </article>
+
+        <article class="project-card">
+          <button class="image-button" data-image="assets/japan-regional-map.jpg" data-title="Japan — Regional Reference Map">
+            <img src="assets/japan-regional-map.jpg" alt="Reference map of Japan showing cities, roads, railroads, rivers, and provinces">
+            <span class="view-label">VIEW MAP ↗</span>
+          </button>
+          <div class="project-info"><div><p class="eyebrow">CARTOGRAPHIC DESIGN</p><h3>Japan — Regional Reference Map</h3></div></div>
+          <p class="project-desc">A regional map of Japan showing its island geography, prefectural boundaries, cities, transportation corridors, and surrounding waters.</p>
+        </article>
+
+        <article class="project-card">
+          <button class="image-button" data-image="assets/otter-tail-county-map.jpg" data-title="Otter Tail County, Minnesota">
+            <img src="assets/otter-tail-county-map.jpg" alt="Detailed cartographic map of Otter Tail County, Minnesota, showing lakes, roads, communities, and county geography">
+            <span class="view-label">VIEW MAP ↗</span>
+          </button>
+          <div class="project-info"><div><p class="eyebrow">COUNTY CARTOGRAPHY</p><h3>Otter Tail County, Minnesota</h3></div></div>
+          <p class="project-desc">County-scale reference map emphasizing the region's dense lake network, road system, communities, and local geography.</p>
+          <p class="small-note">Cartographer: Johnathan Banks.</p>
+        </article>
+
+        <article class="project-card">
+          <button class="image-button" data-image="assets/harrisonburg-land-use-change-1992-2019.jpg" data-title="Land Use Change in Harrisonburg, 1992 to 2019">
+            <img src="assets/harrisonburg-land-use-change-1992-2019.jpg" alt="Harrisonburg land-use transition map from 1992 to 2019, showing developed, cultivated, forest, and environmental land-cover transitions">
+            <span class="view-label">VIEW MAP ↗</span>
+          </button>
+          <div class="project-info"><div><p class="eyebrow">LAND-COVER CHANGE · CARTOGRAPHY</p><h3>Harrisonburg Land-Use Change</h3></div></div>
+          <p class="project-desc">A transition map of land-use change across Harrisonburg between 1992 and 2019. The map distinguishes areas of no change from transitions among developed, cultivated, forest, and environmental land-cover classes.</p>
+          <p class="small-note">The map's original title, legend categories, north arrow, scale bar, and cartographer credit are retained.</p>
+        </article>
+
+        <article class="project-card">
+          <button class="image-button" data-image="assets/campground-map.jpg" data-title="Trout Pond Campground Mapping">
+            <img src="assets/campground-map.jpg" alt="Trout Pond campground map showing campsites and site types">
+            <span class="view-label">VIEW MAP ↗</span>
+          </button>
+          <div class="project-info"><div><p class="eyebrow">US FOREST SERVICE · FIELD GIS</p><h3>Trout Pond Campground</h3></div></div>
+          <p class="project-desc">Field mapping of campsite locations, dimensions, boundaries, and infrastructure using GNSS and Esri Field Maps to support an updated campground map.</p>
+        </article>
+      </div>
+
+      <section class="slideshow-panel" id="glacier-slideshow" aria-label="Himalayan glacier analysis slideshow">
+        <div class="slideshow-heading">
+          <div><p class="eyebrow">FULL PRESENTATION · 21 SLIDES</p><h3>Himalayan Glacier Retreat <em>slide deck.</em></h3></div>
+          <a class="button button-outline" href="assets/Himalayan-Glacier-Time-Series-Analysis.pptx" download>Download PowerPoint ↓</a>
+        </div>
+        <div class="slide-viewer">
+          <button class="slide-arrow" id="slide-prev" type="button" aria-label="Previous slide">←</button>
+          <img id="glacier-slide-image" src="assets/glacier-slides/slide-01.jpg" alt="Slide 1 of the Himalayan glacier retreat analysis presentation">
+          <button class="slide-arrow" id="slide-next" type="button" aria-label="Next slide">→</button>
+        </div>
+        <div class="slide-controls"><span id="slide-count">Slide 1 of 21</span><div class="slide-dots" id="slide-dots" aria-label="Choose a slide"></div></div>
+        <p class="small-note">This browser viewer displays the presentation slide-by-slide. The downloadable .pptx remains the original editable PowerPoint file.</p>
+      </section>
+
+    </section>
+
+    <section class="applications-section" id="applications">
+      <div class="section-heading">
+        <div><p class="eyebrow">02 — WEB APPLICATIONS</p><h2>Maps you can <em>explore.</em></h2></div>
+        <p class="section-note">Interactive ArcGIS applications and StoryMaps, alongside a water-quality monitoring dashboard currently in design for VEJA.</p>
+      </div>
+      <div class="app-list">
+        <a class="app-row" href="https://www.arcgis.com/apps/dashboards/1ba2e37c353e47c18b53ff2508024598" target="_blank" rel="noopener">
+          <span class="app-number">01</span><span class="app-type">ARCGIS DASHBOARD</span><span class="app-title">JMU Emergency Response Map</span><span class="app-arrow">↗</span>
+        </a>
+        <a class="app-row" href="https://storymaps.arcgis.com/stories/fb02145b8e8a4d5e9c9e5d8efe7c41c9" target="_blank" rel="noopener">
+          <span class="app-number">02</span><span class="app-type">ARCGIS STORYMAP</span><span class="app-title">Trash-Free Shenandoah</span><span class="app-arrow">↗</span>
+        </a>
+        <a class="app-row" href="https://storymaps.arcgis.com/stories/348f96f5c42e4e90859aad462f6f1b9b" target="_blank" rel="noopener">
+          <span class="app-number">03</span><span class="app-type">ARCGIS STORYMAP</span><span class="app-title">Human & Chimpanzee Interaction</span><span class="app-arrow">↗</span>
+        </a>
+
+        <div class="app-row app-row-static">
+          <span class="app-number">04</span><span class="app-type">IN DEVELOPMENT</span><span class="app-title">VEJA Water-Quality Monitoring Dashboard</span><span class="app-arrow">↗</span>
+        </div>
+      </div>
+
+      <div class="current-project-note">
+        <p class="eyebrow">CURRENT DESIGN PROJECT · AUGUSTA COUNTY / SOUTH RIVER REGION</p>
+        <h3>VEJA environmental monitoring dashboard</h3>
+        <p>Designing an interactive GIS-based water-quality monitoring dashboard for the Valley Environmental Justice Alliance (VEJA), supporting community access to watershed context and monitoring information in the South River area affected by the DuPont environmental contamination legacy. The current phase focuses on the GIS database, map layers, and dashboard structure; live sensor feeds and laboratory results are future integrations, not yet represented as live data.</p>
+      </div>
+    </section>
+
+    <section class="field-section" id="fieldwork">
+      <div class="section-heading">
+        <div><p class="eyebrow">03 — FIELD EXPERIENCE</p><h2>Beyond the <em>desktop.</em></h2></div>
+        <p class="section-note">Field ecology, forestry, GPS data collection, and environmental monitoring in working landscapes.</p>
+      </div>
+
+      <div class="field-grid">
+        <article class="field-card">
+          <img src="https://www.uaf.edu/aurora/images/fall2025/toolik-50/StudentsSampling-ErinTowns-Aug2023_1200x700.jpg" alt="Researchers sampling in tundra near Toolik Field Station; illustrative institutional fieldwork photograph">
+          <div class="field-content">
+            <p class="eyebrow">ALASKA · MAY—AUGUST 2025</p>
+            <h3>National Ecological Observatory Network (NEON)</h3>
+            <p><b>Flora & Soils Crew Member</b> · Interior and North Slope, Alaska</p>
+            <p>Worked six days per week across Arctic and boreal field sites, including Toolik and the North Slope. Collected and quality-checked plant and soil observations and samples for long-term ecological monitoring, using field protocols, GPS, and data-management workflows.</p>
+            <a class="field-source" href="https://www.uaf.edu/aurora/archives/fall-2025/nurturing-arctic-science-and-scientists.php" target="_blank" rel="noopener">Photo: University of Alaska Fairbanks / Erin Towns ↗</a>
+          </div>
+        </article>
+        <article class="field-card">
+          <img src="https://images.ctfassets.net/416ywc1laqmd/6xzyWsTZ4XZXbPeLQWgWnU/6fc81b824ed24422f7779bae4fbbd2f6/pge-1312.jpg" alt="Utility vegetation-management workers inspecting trees along a forested power-line right-of-way; illustrative photograph">
+          
+          <div class="field-content">
+            <p class="eyebrow">CURRENT ROLE · VIRGINIA</p>
+            <h3>Utility Forestry</h3>
+            <p><b>Utility Forester</b></p>
+            <a class="field-source" href="https://portlandgeneral.com/media-gallery/vegetation-management" target="_blank" rel="noopener">Illustrative photo: Portland General Electric ↗</a>
+            <p>Currently working in utility forestry, applying field-based vegetation assessment, site documentation, and practical land-management judgment in the context of utility infrastructure and right-of-way operations.</p>
+          </div>
+        </article>
+        <article class="field-card">
+          <img src="https://s3.ca-central-1.amazonaws.com/files.ca.galaxydigital.com/5113/agency/104945-2914525-3c1f672b_f.jpg" alt="Volunteers collecting water samples at a forest stream; illustrative watershed fieldwork photograph">
+          
+          <div class="field-content">
+            <p class="eyebrow">SHENANDOAH & POTOMAC WATERSHEDS · 2026–2027</p>
+            <h3>Shenandoah & Potomac Riverkeepers Network</h3>
+            <p><b>Environmental GIS Research Intern</b></p>
+            <a class="field-source" href="https://www.ivolunteer.ca/agency/detail/?agency_id=104945" target="_blank" rel="noopener">Illustrative photo: A Rocha Canada / iVolunteer ↗</a>
+            <p>Combined GIS and remote sensing analysis of algal-bloom extent and nitrogen pollution with watershed-focused field engagement and conversations with agricultural landowners about livestock-related pollution. Integrated satellite imagery, land use, and water-quality information to support advocacy and watershed management.</p>
+          </div>
+        </article>
+        <article class="field-card">
+          <img src="https://cegepstfe.ca/app/uploads/2022/11/TMN_Amenagement-de-la-ressouce-forestiere.jpg.webp" alt="Forestry students measuring and marking trees during a forest inventory; illustrative photograph">
+          
+          <div class="field-content">
+            <p class="eyebrow">FORESTRY · FIELD METHODS</p>
+            <h3>Forestry & Forest Inventory</h3>
+            <p><b>Field Forestry Lab Assistant · Forest Inventory</b></p>
+            <a class="field-source" href="https://cegepstfe.ca/programmes/amenagement-de-la-ressource-forestiere-2/" target="_blank" rel="noopener">Illustrative photo: Cégep de Saint-Félicien ↗</a>
+            <p>Supported field-based forestry instruction and forest inventory work, recording tree species, diameter, stocking density, and basal area. Used field observations and spatial data to support ecological assessment and mapping.</p>
+          </div>
+        </article>
+        <article class="field-card">
+          <img src="https://www.fs.usda.gov/forestmanagement/recruitment_saf/images/student-intern-ahl_0856.jpg" alt="Forestry fieldwork photograph from the USDA Forest Service; illustrative image">
+          <div class="field-content">
+            <p class="eyebrow">WEST VIRGINIA · 2026</p>
+            <h3>USFS Trout Pond Mapping</h3>
+            <p><b>Field Mapping Technician</b> · Trout Pond, West Virginia</p>
+            <p>Mapped campsites, boundaries, dimensions, and infrastructure using GNSS and Esri Field Maps to support an updated campground map and recreation inventory.</p>
+            <a class="field-source" href="https://www.fs.usda.gov/forestmanagement/recruitment_saf/studentinternships.shtml" target="_blank" rel="noopener">Illustrative photo: USDA Forest Service ↗</a>
+          </div>
+        </article>
+
+        <article class="field-card">
+          <img src="https://sentrekin.com/wp-content/uploads/2025/08/ag_donya-768x1024.jpg" alt="Field researcher collecting stream data during the Chasing Salt community-science project">
+          
+          <div class="field-content">
+            <p class="eyebrow">RIPARIAN ECOLOGY · COMMUNITY SCIENCE</p>
+            <h3>Chasing Salt</h3>
+            <p><b>Riparian Community-Science Project</b></p>
+            <a class="field-source" href="https://sentrekin.com/communityscience/" target="_blank" rel="noopener">Project photo: Chasing Salt / Aquatic Entomology ↗</a>
+            <p>Participated in field-based community science examining road-salt pollution in riparian environments. The project focuses on documenting salt exposure and considering how sodium chloride inputs affect freshwater and riparian ecosystems.</p>
+          </div>
+        </article>
+      </div>
+      <p class="disclaimer">Some fieldwork photographs are illustrative institutional images and are credited to their sources; they are not represented as personal photographs.</p>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-main">
+        <p class="eyebrow">04 — ABOUT</p>
+        <h2>Science-minded.<br><em>Spatially focused.</em></h2>
+        <p class="about-copy">I graduated from James Madison University in December 2026 with a B.S. in Geography (Applied GIS Focus) and a minor in Environmental Science. My work combines geospatial analysis, remote sensing, ecological data, and field-based research to better understand environmental change.</p>
+        <p class="about-copy">My work connects spatial analysis to environmental questions — from Arctic vegetation and glacier change to stream restoration, water-quality monitoring, riparian salt impacts, and field-based forestry.</p>
+        <a class="button button-outline" href="assets/Johnathan-Banks-Resume.pdf" target="_blank" rel="noopener">Download résumé <span>↓</span></a>
+      </div>
+      <div class="about-side">
+        <div class="credential"><span class="credential-label">EDUCATION</span><strong>James Madison University</strong><span>B.S. Geography, Applied GIS Focus<br>Minor: Environmental Science · GPA 3.6<br>Graduated December 2026</span></div>
+        <div class="credential"><span class="credential-label">CERTIFICATION PREPARATION</span><strong>GIS Professional Certification</strong><span>GISCI — Completed PreGISP Examination, November 2026</span></div>
+        <div class="credential"><span class="credential-label">TECHNICAL TOOLKIT</span><div class="skill-tags"><span>ArcGIS Pro</span><span>ArcGIS Online</span><span>QGIS</span><span>R</span><span>Python</span><span>SQL</span><span>Google Earth Engine</span><span>ENVI</span><span>Esri Field Maps</span><span>Garmin GPS</span></div></div>
+        <div class="credential"><span class="credential-label">FOCUS AREAS</span><div class="skill-tags"><span>Remote sensing</span><span>Spatial analysis</span><span>Cartography</span><span>Ecological monitoring</span><span>Field data collection</span><span>Environmental GIS</span></div></div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <p class="eyebrow">05 — GET IN TOUCH</p>
+      <h2>Have a project<br>in <em>mind?</em></h2>
+      <p>I'm interested in geospatial analysis, environmental research, conservation, and field-oriented GIS opportunities.</p>
+      <a class="contact-email" href="mailto:johnathanaubreyb@gmail.com">johnathanaubreyb@gmail.com ↗</a>
+      <p class="contact-phone">+1 619-517-6709</p>
+      <p class="contact-phone"><a href="https://www.linkedin.com/in/johnathan-banks-867084386/" target="_blank" rel="noopener">LinkedIn profile ↗</a></p>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="wordmark" href="#home">JB<span>.</span></a><span>© <span id="year"></span> JOHNATHAN BANKS</span><a href="https://www.linkedin.com/in/johnathan-banks-867084386/" target="_blank" rel="noopener">LINKEDIN ↗</a><a href="#home">BACK TO TOP ↑</a></footer>
+
+  <div class="lightbox" aria-hidden="true">
+    <button class="lightbox-close" aria-label="Close image">×</button>
+    <p class="lightbox-title"></p>
+    <img src="" alt="">
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
