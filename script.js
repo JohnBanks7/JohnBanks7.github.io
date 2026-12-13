@@ -1,81 +1,135 @@
-document.getElementById("year").textContent = new Date().getFullYear();
+/* Portfolio interactions: project lightbox, navigation, and Himalayan slideshow.
+   This file is mirrored inline at the end of index.html so the controls still
+   work if script.js is accidentally omitted when the site is uploaded. */
+(function () {
+  "use strict";
 
-const toggle = document.querySelector(".menu-toggle");
-const nav = document.querySelector(".nav");
-if (toggle && nav) {
-  toggle.addEventListener("click", () => {
-    const open = nav.classList.toggle("open");
-    toggle.setAttribute("aria-expanded", open ? "true" : "false");
-  });
-  document.querySelectorAll(".nav a").forEach(a => a.addEventListener("click", () => nav.classList.remove("open")));
-}
+  function initializePortfolio() {
+    const year = document.getElementById("year");
+    if (year) year.textContent = String(new Date().getFullYear());
 
-const lightbox = document.querySelector(".lightbox");
-if (lightbox) {
-  const lightboxImg = lightbox.querySelector("img");
-  const lightboxTitle = lightbox.querySelector(".lightbox-title");
-  document.querySelectorAll("[data-image]").forEach(button => {
-    button.addEventListener("click", () => {
-      lightboxImg.src = button.dataset.image;
-      lightboxImg.alt = button.dataset.title || "Portfolio project image";
-      lightboxTitle.textContent = button.dataset.title || "";
-      lightbox.classList.add("open");
-      lightbox.setAttribute("aria-hidden", "false");
+    // Mobile navigation.
+    const menuToggle = document.querySelector(".menu-toggle");
+    const nav = document.querySelector(".nav");
+    if (menuToggle && nav) {
+      menuToggle.addEventListener("click", function () {
+        const isOpen = nav.classList.toggle("open");
+        menuToggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+        menuToggle.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
+      });
+      nav.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", function () {
+          nav.classList.remove("open");
+          menuToggle.setAttribute("aria-expanded", "false");
+          menuToggle.setAttribute("aria-label", "Open navigation");
+        });
+      });
+    }
+
+    // Project image lightbox.
+    const lightbox = document.querySelector(".lightbox");
+    const lightboxImage = lightbox ? lightbox.querySelector("img") : null;
+    const lightboxTitle = lightbox ? lightbox.querySelector(".lightbox-title") : null;
+    const lightboxClose = lightbox ? lightbox.querySelector(".lightbox-close") : null;
+
+    function closeLightbox() {
+      if (!lightbox) return;
+      lightbox.classList.remove("open");
+      lightbox.setAttribute("aria-hidden", "true");
+      if (lightboxImage) lightboxImage.removeAttribute("src");
+    }
+
+    if (lightbox && lightboxImage && lightboxTitle) {
+      document.querySelectorAll(".image-button[data-image]").forEach(function (button) {
+        button.type = "button";
+        button.addEventListener("click", function (event) {
+          event.preventDefault();
+          const imagePath = button.getAttribute("data-image");
+          if (!imagePath) return;
+          lightboxImage.src = imagePath;
+          lightboxImage.alt = button.getAttribute("data-title") || "Portfolio project image";
+          lightboxTitle.textContent = button.getAttribute("data-title") || "";
+          lightbox.classList.add("open");
+          lightbox.setAttribute("aria-hidden", "false");
+        });
+      });
+
+      if (lightboxClose) {
+        lightboxClose.type = "button";
+        lightboxClose.addEventListener("click", closeLightbox);
+      }
+      lightbox.addEventListener("click", function (event) {
+        if (event.target === lightbox) closeLightbox();
+      });
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") closeLightbox();
+      });
+    }
+
+    // Himalayan glacier slideshow.
+    const slideImage = document.getElementById("glacier-slide-image");
+    const slideCount = document.getElementById("slide-count");
+    const slideDots = document.getElementById("slide-dots");
+    const previousButton = document.getElementById("slide-prev");
+    const nextButton = document.getElementById("slide-next");
+
+    if (slideImage && slideCount && slideDots && previousButton && nextButton) {
+      const totalSlides = 21;
+      let currentSlide = 1;
+
+      function showSlide(requestedSlide) {
+        currentSlide = Math.min(totalSlides, Math.max(1, requestedSlide));
+        const slideNumber = String(currentSlide).padStart(2, "0");
+        slideImage.src = "assets/glacier-slides/slide-" + slideNumber + ".jpg";
+        slideImage.alt = "Slide " + currentSlide + " of " + totalSlides + " of the Himalayan glacier retreat analysis presentation";
+        slideCount.textContent = "Slide " + currentSlide + " of " + totalSlides;
+        slideImage.dataset.currentSlide = String(currentSlide);
+
+        slideDots.querySelectorAll(".slide-dot").forEach(function (dot, index) {
+          const active = index + 1 === currentSlide;
+          dot.classList.toggle("active", active);
+          if (active) dot.setAttribute("aria-current", "true");
+          else dot.removeAttribute("aria-current");
+        });
+
+        previousButton.disabled = currentSlide === 1;
+        nextButton.disabled = currentSlide === totalSlides;
+      }
+
+      // Build the numbered navigation dots exactly once.
+      if (!slideDots.querySelector(".slide-dot")) {
+        for (let slide = 1; slide <= totalSlides; slide += 1) {
+          const dot = document.createElement("button");
+          dot.type = "button";
+          dot.className = "slide-dot";
+          dot.setAttribute("aria-label", "Go to slide " + slide);
+          dot.title = "Go to slide " + slide;
+          dot.addEventListener("click", function () { showSlide(slide); });
+          slideDots.appendChild(dot);
+        }
+      }
+
+      previousButton.type = "button";
+      nextButton.type = "button";
+      previousButton.addEventListener("click", function () { showSlide(currentSlide - 1); });
+      nextButton.addEventListener("click", function () { showSlide(currentSlide + 1); });
+      showSlide(1);
+    }
+
+    // Use the bundled Chasing Salt image if an external image fails to load.
+    document.querySelectorAll("img[data-fallback]").forEach(function (image) {
+      image.addEventListener("error", function () {
+        if (image.dataset.fallbackUsed === "true") return;
+        image.dataset.fallbackUsed = "true";
+        image.src = image.dataset.fallback;
+        image.alt = image.dataset.fallbackAlt || image.alt;
+      });
     });
-  });
-  function closeLightbox() {
-    lightbox.classList.remove("open");
-    lightbox.setAttribute("aria-hidden", "true");
-    lightboxImg.src = "";
-  }
-  lightbox.querySelector(".lightbox-close").addEventListener("click", closeLightbox);
-  lightbox.addEventListener("click", e => { if (e.target === lightbox) closeLightbox(); });
-  document.addEventListener("keydown", e => { if (e.key === "Escape") closeLightbox(); });
-}
-
-// 21-slide browser viewer; the original .pptx is also provided as a download.
-const slideImage = document.getElementById("glacier-slide-image");
-if (slideImage) {
-  const totalSlides = 21;
-  let currentSlide = 1;
-  const count = document.getElementById("slide-count");
-  const dots = document.getElementById("slide-dots");
-  const prev = document.getElementById("slide-prev");
-  const next = document.getElementById("slide-next");
-
-  function showSlide(n) {
-    currentSlide = Math.max(1, Math.min(totalSlides, n));
-    const number = String(currentSlide).padStart(2, "0");
-    slideImage.src = `assets/glacier-slides/slide-${number}.jpg`;
-    slideImage.alt = `Slide ${currentSlide} of the Himalayan glacier retreat analysis presentation`;
-    count.textContent = `Slide ${currentSlide} of ${totalSlides}`;
-    dots.querySelectorAll(".slide-dot").forEach((dot, i) => {
-      dot.classList.toggle("active", i + 1 === currentSlide);
-      dot.setAttribute("aria-current", i + 1 === currentSlide ? "true" : "false");
-    });
-    prev.disabled = currentSlide === 1;
-    next.disabled = currentSlide === totalSlides;
   }
 
-  for (let i = 1; i <= totalSlides; i++) {
-    const dot = document.createElement("button");
-    dot.type = "button";
-    dot.className = "slide-dot";
-    dot.setAttribute("aria-label", `Go to slide ${i}`);
-    dot.addEventListener("click", () => showSlide(i));
-    dots.appendChild(dot);
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initializePortfolio, { once: true });
+  } else {
+    initializePortfolio();
   }
-  prev.addEventListener("click", () => showSlide(currentSlide - 1));
-  next.addEventListener("click", () => showSlide(currentSlide + 1));
-  showSlide(1);
-}
-
-// Use the bundled local illustration if the remote Chasing Salt image is unavailable.
-document.querySelectorAll("img[data-fallback]").forEach((img) => {
-  img.addEventListener("error", () => {
-    if (img.dataset.fallbackUsed) return;
-    img.dataset.fallbackUsed = "true";
-    img.src = img.dataset.fallback;
-    img.alt = img.dataset.fallbackAlt || img.alt;
-  });
-});
+})();

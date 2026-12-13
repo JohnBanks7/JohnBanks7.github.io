@@ -1,24 +1,15 @@
-JOHNATHAN BANKS PORTFOLIO — START HERE
+JOHNATHAN BANKS PORTFOLIO — REPLACEMENT PACKAGE
 
-This is the complete website package. It includes the updated homepage photo,
-all map and research projects, the Chasing Salt image fallback, the résumé,
-PowerPoint downloads, and all 21 Himalayan slideshow images.
+This ZIP contains the complete website, including all maps, posters, slide images, presentation downloads, résumé, and the updated Himalayan homepage photo.
 
-TO UPDATE YOUR GITHUB WEBSITE (NO HTML EDITING NEEDED)
+TO UPDATE YOUR GITHUB WEBSITE:
+1. Extract this ZIP.
+2. Open GitHub Desktop and open your JohnBanks7.github.io repository.
+3. Choose Repository > Show in Finder.
+4. Copy EVERYTHING inside the extracted folder into the repository folder. Choose Replace when asked.
+5. In GitHub Desktop, commit the changes to main, then click Push origin.
 
-1. Download this ZIP and double-click it to extract the folder.
-2. Open GitHub Desktop.
-3. Open your JohnBanks7.github.io repository in GitHub Desktop, then choose
-   Repository > Show in Finder.
-4. Open the extracted portfolio folder. Select EVERYTHING inside it
-   (index.html, styles.css, script.js, README.md, assets, and this guide).
-5. Copy those items into the JohnBanks7.github.io folder shown in Finder.
-   Choose Replace when macOS asks whether to replace existing files.
-   Important: copy the contents of the extracted folder, not the folder itself.
-6. Return to GitHub Desktop. Enter a summary such as "Update portfolio homepage photo".
-7. Click Commit to main, then click Push origin.
-
-The repository root must have index.html beside the assets folder.
-Do not upload the ZIP file itself to GitHub.
-
-Website: https://johnbanks7.github.io
+IMPORTANT:
+- index.html, styles.css, script.js, README.md, START-HERE.txt, and assets/ must all be together at the repository root.
+- Do not upload the ZIP itself. Extract it first.
+- Project image lightboxes and the Himalayan slide controls are embedded in index.html, so they do not depend on script.js loading separately.

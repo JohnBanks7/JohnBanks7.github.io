@@ -57,3 +57,12 @@
   border-bottom: 1px solid rgba(183,200,157,.35);
 }
 .field-source:hover { opacity: .75; }
+
+
+/* Interaction reliability: keep project and slideshow controls clickable. */
+.image-button { pointer-events: auto; position: relative; }
+.view-label { pointer-events: none; }
+.slide-arrow, .slide-dot, .lightbox-close { pointer-events: auto; touch-action: manipulation; }
+.slide-arrow { position: relative; z-index: 2; }
+.slide-dots { position: relative; z-index: 2; }
+.lightbox.open { pointer-events: auto; }

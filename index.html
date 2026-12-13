@@ -59,7 +59,7 @@
 
       <div class="project-grid revised-project-grid">
         <article class="project-card project-feature">
-          <button class="image-button" data-image="assets/arctic-poster.jpg" data-title="Circumpolar Arctic Vegetation and Summer Temperature, 2001–2025">
+          <button type="button" class="image-button" data-image="assets/arctic-poster.jpg" data-title="Circumpolar Arctic Vegetation and Summer Temperature, 2001–2025">
             <img src="assets/arctic-poster.jpg" alt="Research poster mapping circumpolar Arctic vegetation greenness, summer temperature, and elevation">
             <span class="view-label">VIEW PROJECT ↗</span>
           </button>
@@ -69,7 +69,7 @@
         </article>
 
         <article class="project-card">
-          <button class="image-button" data-image="assets/smith-creek-retrospective-poster.jpg" data-title="A 20-Year Retrospective Analysis on Stream Restoration: A Case Study of Smith Creek">
+          <button type="button" class="image-button" data-image="assets/smith-creek-retrospective-poster.jpg" data-title="A 20-Year Retrospective Analysis on Stream Restoration: A Case Study of Smith Creek">
             <img src="assets/smith-creek-retrospective-poster.jpg" alt="Research poster on a 20-year retrospective analysis of stream restoration at Smith Creek, co-authored by Olivia Long and John Banks">
             <span class="view-label">VIEW POSTER ↗</span>
           </button>
@@ -80,7 +80,7 @@
         </article>
 
         <article class="project-card">
-          <button class="image-button" data-image="assets/brook-trout-poster.jpg" data-title="Brook Trout Thermal Habitat and Riparian Restoration">
+          <button type="button" class="image-button" data-image="assets/brook-trout-poster.jpg" data-title="Brook Trout Thermal Habitat and Riparian Restoration">
             <img src="assets/brook-trout-poster.jpg" alt="Brook trout research poster about stream temperature and riparian restoration">
             <span class="view-label">VIEW PROJECT ↗</span>
           </button>
@@ -91,7 +91,7 @@
         </article>
 
         <article class="project-card">
-          <button class="image-button" data-image="assets/andes-amazon-headwaters-map.jpg" data-title="The Andes: Headwaters of the Amazon">
+          <button type="button" class="image-button" data-image="assets/andes-amazon-headwaters-map.jpg" data-title="The Andes: Headwaters of the Amazon">
             <img src="assets/andes-amazon-headwaters-map.jpg" alt="Cartographic map of the Andes and Amazon river basin">
             <span class="view-label">VIEW MAP ↗</span>
           </button>
@@ -100,7 +100,7 @@
         </article>
 
         <article class="project-card">
-          <button class="image-button" data-image="assets/pacific-northwest-map.jpg" data-title="The American Pacific Northwest">
+          <button type="button" class="image-button" data-image="assets/pacific-northwest-map.jpg" data-title="The American Pacific Northwest">
             <img src="assets/pacific-northwest-map.jpg" alt="Regional map of Washington, Oregon, and Idaho titled The American Pacific Northwest">
             <span class="view-label">VIEW MAP ↗</span>
           </button>
@@ -110,7 +110,7 @@
         </article>
 
         <article class="project-card">
-          <button class="image-button" data-image="assets/california-precipitation-wildfire-map.jpg" data-title="California Precipitation and Wildfires">
+          <button type="button" class="image-button" data-image="assets/california-precipitation-wildfire-map.jpg" data-title="California Precipitation and Wildfires">
             <img src="assets/california-precipitation-wildfire-map.jpg" alt="California map comparing precipitation patterns and wildfire locations">
             <span class="view-label">VIEW MAP ↗</span>
           </button>
@@ -120,7 +120,7 @@
         </article>
 
         <article class="project-card">
-          <button class="image-button" data-image="assets/japan-regional-map.jpg" data-title="Japan — Regional Reference Map">
+          <button type="button" class="image-button" data-image="assets/japan-regional-map.jpg" data-title="Japan — Regional Reference Map">
             <img src="assets/japan-regional-map.jpg" alt="Reference map of Japan showing cities, roads, railroads, rivers, and provinces">
             <span class="view-label">VIEW MAP ↗</span>
           </button>
@@ -129,7 +129,7 @@
         </article>
 
         <article class="project-card">
-          <button class="image-button" data-image="assets/otter-tail-county-map.jpg" data-title="Otter Tail County, Minnesota">
+          <button type="button" class="image-button" data-image="assets/otter-tail-county-map.jpg" data-title="Otter Tail County, Minnesota">
             <img src="assets/otter-tail-county-map.jpg" alt="Detailed cartographic map of Otter Tail County, Minnesota, showing lakes, roads, communities, and county geography">
             <span class="view-label">VIEW MAP ↗</span>
           </button>
@@ -139,7 +139,7 @@
         </article>
 
         <article class="project-card">
-          <button class="image-button" data-image="assets/harrisonburg-land-use-change-1992-2019.jpg" data-title="Land Use Change in Harrisonburg, 1992 to 2019">
+          <button type="button" class="image-button" data-image="assets/harrisonburg-land-use-change-1992-2019.jpg" data-title="Land Use Change in Harrisonburg, 1992 to 2019">
             <img src="assets/harrisonburg-land-use-change-1992-2019.jpg" alt="Harrisonburg land-use transition map from 1992 to 2019, showing developed, cultivated, forest, and environmental land-cover transitions">
             <span class="view-label">VIEW MAP ↗</span>
           </button>
@@ -149,7 +149,7 @@
         </article>
 
         <article class="project-card">
-          <button class="image-button" data-image="assets/campground-map.jpg" data-title="Trout Pond Campground Mapping">
+          <button type="button" class="image-button" data-image="assets/campground-map.jpg" data-title="Trout Pond Campground Mapping">
             <img src="assets/campground-map.jpg" alt="Trout Pond campground map showing campsites and site types">
             <span class="view-label">VIEW MAP ↗</span>
           </button>
@@ -311,6 +311,143 @@
     <p class="lightbox-title"></p>
     <img src="" alt="">
   </div>
-  <script src="script.js"></script>
+  <script>
+/* Portfolio interactions: project lightbox, navigation, and Himalayan slideshow.
+   This file is mirrored inline at the end of index.html so the controls still
+   work if script.js is accidentally omitted when the site is uploaded. */
+(function () {
+  "use strict";
+
+  function initializePortfolio() {
+    const year = document.getElementById("year");
+    if (year) year.textContent = String(new Date().getFullYear());
+
+    // Mobile navigation.
+    const menuToggle = document.querySelector(".menu-toggle");
+    const nav = document.querySelector(".nav");
+    if (menuToggle && nav) {
+      menuToggle.addEventListener("click", function () {
+        const isOpen = nav.classList.toggle("open");
+        menuToggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+        menuToggle.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
+      });
+      nav.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", function () {
+          nav.classList.remove("open");
+          menuToggle.setAttribute("aria-expanded", "false");
+          menuToggle.setAttribute("aria-label", "Open navigation");
+        });
+      });
+    }
+
+    // Project image lightbox.
+    const lightbox = document.querySelector(".lightbox");
+    const lightboxImage = lightbox ? lightbox.querySelector("img") : null;
+    const lightboxTitle = lightbox ? lightbox.querySelector(".lightbox-title") : null;
+    const lightboxClose = lightbox ? lightbox.querySelector(".lightbox-close") : null;
+
+    function closeLightbox() {
+      if (!lightbox) return;
+      lightbox.classList.remove("open");
+      lightbox.setAttribute("aria-hidden", "true");
+      if (lightboxImage) lightboxImage.removeAttribute("src");
+    }
+
+    if (lightbox && lightboxImage && lightboxTitle) {
+      document.querySelectorAll(".image-button[data-image]").forEach(function (button) {
+        button.type = "button";
+        button.addEventListener("click", function (event) {
+          event.preventDefault();
+          const imagePath = button.getAttribute("data-image");
+          if (!imagePath) return;
+          lightboxImage.src = imagePath;
+          lightboxImage.alt = button.getAttribute("data-title") || "Portfolio project image";
+          lightboxTitle.textContent = button.getAttribute("data-title") || "";
+          lightbox.classList.add("open");
+          lightbox.setAttribute("aria-hidden", "false");
+        });
+      });
+
+      if (lightboxClose) {
+        lightboxClose.type = "button";
+        lightboxClose.addEventListener("click", closeLightbox);
+      }
+      lightbox.addEventListener("click", function (event) {
+        if (event.target === lightbox) closeLightbox();
+      });
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") closeLightbox();
+      });
+    }
+
+    // Himalayan glacier slideshow.
+    const slideImage = document.getElementById("glacier-slide-image");
+    const slideCount = document.getElementById("slide-count");
+    const slideDots = document.getElementById("slide-dots");
+    const previousButton = document.getElementById("slide-prev");
+    const nextButton = document.getElementById("slide-next");
+
+    if (slideImage && slideCount && slideDots && previousButton && nextButton) {
+      const totalSlides = 21;
+      let currentSlide = 1;
+
+      function showSlide(requestedSlide) {
+        currentSlide = Math.min(totalSlides, Math.max(1, requestedSlide));
+        const slideNumber = String(currentSlide).padStart(2, "0");
+        slideImage.src = "assets/glacier-slides/slide-" + slideNumber + ".jpg";
+        slideImage.alt = "Slide " + currentSlide + " of " + totalSlides + " of the Himalayan glacier retreat analysis presentation";
+        slideCount.textContent = "Slide " + currentSlide + " of " + totalSlides;
+        slideImage.dataset.currentSlide = String(currentSlide);
+
+        slideDots.querySelectorAll(".slide-dot").forEach(function (dot, index) {
+          const active = index + 1 === currentSlide;
+          dot.classList.toggle("active", active);
+          if (active) dot.setAttribute("aria-current", "true");
+          else dot.removeAttribute("aria-current");
+        });
+
+        previousButton.disabled = currentSlide === 1;
+        nextButton.disabled = currentSlide === totalSlides;
+      }
+
+      // Build the numbered navigation dots exactly once.
+      if (!slideDots.querySelector(".slide-dot")) {
+        for (let slide = 1; slide <= totalSlides; slide += 1) {
+          const dot = document.createElement("button");
+          dot.type = "button";
+          dot.className = "slide-dot";
+          dot.setAttribute("aria-label", "Go to slide " + slide);
+          dot.title = "Go to slide " + slide;
+          dot.addEventListener("click", function () { showSlide(slide); });
+          slideDots.appendChild(dot);
+        }
+      }
+
+      previousButton.type = "button";
+      nextButton.type = "button";
+      previousButton.addEventListener("click", function () { showSlide(currentSlide - 1); });
+      nextButton.addEventListener("click", function () { showSlide(currentSlide + 1); });
+      showSlide(1);
+    }
+
+    // Use the bundled Chasing Salt image if an external image fails to load.
+    document.querySelectorAll("img[data-fallback]").forEach(function (image) {
+      image.addEventListener("error", function () {
+        if (image.dataset.fallbackUsed === "true") return;
+        image.dataset.fallbackUsed = "true";
+        image.src = image.dataset.fallback;
+        image.alt = image.dataset.fallbackAlt || image.alt;
+      });
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initializePortfolio, { once: true });
+  } else {
+    initializePortfolio();
+  }
+})();
+
+  </script>
 </body>
 </html>

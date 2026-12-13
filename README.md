@@ -18,3 +18,6 @@ Do not upload the ZIP file itself as a single repository file, and do not place 
 The website is intended to be hosted at https://johnbanks7.github.io.
 
 - `assets/johnathan-fieldwork.webp` — personal Himalayan mountain photograph used in the homepage hero.
+
+
+Project image lightbox and the 21-slide Himalayan slideshow are initialized inline in index.html, so these controls continue working even if script.js is not separately uploaded. script.js is included as a matching standalone source copy.
