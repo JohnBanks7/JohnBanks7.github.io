@@ -16,3 +16,5 @@ This is the complete source package for the portfolio website, including the loc
 Do not upload the ZIP file itself as a single repository file, and do not place the contents inside an extra nested folder. The website expects the `assets/` directory to sit beside `index.html`.
 
 The website is intended to be hosted at https://johnbanks7.github.io.
+
+- `assets/johnathan-fieldwork.webp` — personal Himalayan mountain photograph used in the homepage hero.
